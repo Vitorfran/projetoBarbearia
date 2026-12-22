@@ -1,8 +1,8 @@
-# 💈 Projeto Barbearia CORTAÌ
+# 💈 CORTAÌ Barbershop Project
 
-Este é um sistema web desenvolvido para uma barbearia fictícia chamado **CORTAÌ**, com o objetivo de facilitar o agendamento de cortes de cabelo, barbas e serviços relacionados. O projeto foi desenvolvido durante as aulas como atividade prática.
+This is a web system developed for a fictional barbershop called **CORTAÌ**, designed to make it easier to book haircuts, beard trims, and related services. The project was developed during class as a practical assignment.
 
-## 👨‍💻 Desenvolvedores
+## 👨‍💻 Developers
 
 - **Rômulo Matheus**
 - **Vitor Francisco**
@@ -12,17 +12,17 @@ Este é um sistema web desenvolvido para uma barbearia fictícia chamado **CORTA
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## 🛠️ Technologies Used
 
-- **HTML5** + **CSS3** – Estrutura e estilização do front-end
-- **JavaScript** – Funcionalidades interativas
-- **PHP** – Backend para lógica e conexão com o banco de dados
-- **MySQL** – Banco de dados relacional
-- Link do Prototipo do Figma Feito Pelos Membros Do Grupo:https://www.figma.com/design/O4ZEcYHiuy7w7fj7j4PNHQ/barbearia--Community-?node-id=0-1&p=f&t=OiaZZtVdLieETfIf-0
+- **HTML5** + **CSS3** – Front-end structure and styling
+- **JavaScript** – Interactive features
+- **PHP** – Backend for application logic and database connection
+- **MySQL** – Relational database
+- Figma prototype link created by the group members:https://www.figma.com/design/O4ZEcYHiuy7w7fj7j4PNHQ/barbearia--Community-?node-id=0-1&p=f&t=OiaZZtVdLieETfIf-0
 
 ---
 
-## 📁 Estrutura do Projeto
+## 📁 Project Structure
 
 ```
 /assets
@@ -43,34 +43,34 @@ Este é um sistema web desenvolvido para uma barbearia fictícia chamado **CORTA
   └── agendamento.php
   └── meus_agendamentos.php
 
-[projetoBarbearia.sql](./projetobarbearia.sql) (arquivo de criação do banco de dados)
+[projetoBarbearia.sql](./projetobarbearia.sql) (database creation file)
 ```
 
 ---
 
-## 🧪 Como Testar o Projeto
+## 🧪 How to Test the Project
 
-### 1. Requisitos
+### 1. Requirements
 
-- Servidor local como **XAMPP** ou **WAMP**
-- **PHP** e **MySQL** instalados
+- A local server such as **XAMPP** or **WAMP**
+- **PHP** and **MySQL** installed
 
-### 2. Configuração
+### 2. Setup
 
-1. Clone este repositório ou baixe o ZIP e extraia na pasta `htdocs` (se estiver usando XAMPP).
-2. Inicie o Apache e o MySQL pelo painel do XAMPP.
-3. Acesse o `phpMyAdmin` e **crie o banco de dados** com o nome:
+1. Clone this repository or download the ZIP and extract it into the `htdocs` folder (if you are using XAMPP).
+2. Start Apache and MySQL from the XAMPP control panel.
+3. Open `phpMyAdmin` and **create the database** with the name:
 
 ```
 projetobarbearia
 ```
 
-4. Importe o arquivo `projetobarbearia.sql`, localizado na raiz do projeto. Esse arquivo irá criar as tabelas e inserir alguns dados iniciais:
+4. Import the `projetobarbearia.sql` file, located in the project root. This file will create the tables and insert some initial data:
 
-- Tabelas: `usuarios`, `servicos`, `planos`, `agendamentos`, `indisponibilidades`, `horarios_trabalho`, `profissionais_servicos`
-- Inserts iniciais para serviços: Barba, Sobrancelha, Cortes Modernos
+- Tables: `usuarios`, `servicos`, `planos`, `agendamentos`, `indisponibilidades`, `horarios_trabalho`, `profissionais_servicos`
+- Initial inserts for services: Barba, Sobrancelha, Cortes Modernos
 
-5. No navegador, acesse:
+5. In the browser, go to:
 
 ```
 http://localhost/nome-do-projeto/pages/home.php
@@ -78,15 +78,15 @@ http://localhost/nome-do-projeto/pages/home.php
 
 ---
 
-## 🧾 Observações Importantes
+## 🧾 Important Notes
 
-- O login é dividido entre **clientes** e **profissionais**.
-- O sistema está preparado para tratar **agendamentos**, **visualização de horários**, **cadastro de serviços**, e **planos**.
-- O estilo visual é baseado nas cores e estética moderna, visando atrair o público jovem.
+- Login is split between **clients** and **professionals**.
+- The system is designed to handle **appointments**, **schedule viewing**, **service registration**, and **plans**.
+- The visual style is based on modern colors and aesthetics, aiming to appeal to a younger audience.
 
 ---
 
 
-## 📌 Licença
+## 📌 License
 
-Projeto acadêmico sem fins lucrativos.
+Non-profit academic project.
